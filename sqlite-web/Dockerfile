@@ -16,7 +16,7 @@ RUN \
   \
   && apk add --no-cache \
     nginx=1.30.8-r2 \
-    python3=3.14.10-r2 \
+    python3=3.14.11-r0 \
   \
   && pip3 install -r /tmp/requirements.txt \
   \
