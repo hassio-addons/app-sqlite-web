@@ -12,7 +12,7 @@ COPY requirements.txt /tmp/
 # hadolint ignore=DL3042
 RUN \
   apk add --no-cache --virtual .build-dependencies \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
   \
   && apk add --no-cache \
     nginx=1.30.9-r0 \
