@@ -8,6 +8,8 @@
 # Generate Ingress configuration
 bashio::var.json \
     entry "$(bashio::app.ingress_entry)" \
+    interface "$(bashio::app.ip_address)" \
+    port "^$(bashio::app.ingress_port)" \
     | tempio \
         -template /etc/nginx/templates/ingress.gtpl \
         -out /etc/nginx/servers/ingress.conf
