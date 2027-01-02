@@ -1,1 +1,1 @@
-sqlite-web==0.8.2
+sqlite-web==0.8.3
