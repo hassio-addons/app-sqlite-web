@@ -1,6 +1,6 @@
 #!/command/with-contenv bashio
 # ==============================================================================
-# Home Assistant Community Add-on: SQLite Web
+# Home Assistant Community App: SQLite Web
 # Runs the NGINX daemon
 # ==============================================================================
 

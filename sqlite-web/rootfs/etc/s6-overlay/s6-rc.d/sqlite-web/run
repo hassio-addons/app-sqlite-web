@@ -1,7 +1,7 @@
 #!/command/with-contenv bashio
 # shellcheck shell=bash
 # ==============================================================================
-# Home Assistant Community Add-on: SQLite Web
+# Home Assistant Community App: SQLite Web
 # Runs SQLite Web
 # ==============================================================================
 declare -a options
