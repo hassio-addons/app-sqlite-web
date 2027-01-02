@@ -11,24 +11,24 @@ COPY requirements.txt /tmp/
 # Setup base
 # hadolint ignore=DL3042
 RUN \
-  apk add --no-cache --virtual .build-dependencies \
-    py3-pip=26.2.1-r1 \
-  \
-  && apk add --no-cache \
-    nginx=1.30.9-r0 \
-    python3=3.14.11-r0 \
-  \
-  && pip3 install -r /tmp/requirements.txt \
-  \
-  && find /usr/local \
-    \( -type d -a -name test -o -name tests -o -name '__pycache__' \) \
-    -o \( -type f -a -name '*.pyc' -o -name '*.pyo' \) \
-    -exec rm -rf '{}' + \
-  \
-  && apk del --no-cache --purge .build-dependencies \
-  && rm -f -r \
-    /etc/nginx \
-    /tmp/*
+    apk add --no-cache --virtual .build-dependencies \
+        py3-pip=26.2.1-r1 \
+    \
+    && apk add --no-cache \
+        nginx=1.30.9-r0 \
+        python3=3.14.11-r0 \
+    \
+    && pip3 install -r /tmp/requirements.txt \
+    \
+    && find /usr/local \
+        \( -type d -a -name test -o -name tests -o -name '__pycache__' \) \
+        -o \( -type f -a -name '*.pyc' -o -name '*.pyo' \) \
+        -exec rm -rf '{}' + \
+    \
+    && apk del --no-cache --purge .build-dependencies \
+    && rm -f -r \
+        /etc/nginx \
+        /tmp/*
 
 # Copy root filesystem
 COPY rootfs /
